@@ -1,0 +1,13 @@
+{
+  "name": "feishu-kb-sync",
+  "version": "2.0.0",
+  "description": "飞书知识库画板同步 - 读表格、打标签、生成DSL画板、逻辑梳理",
+  "author": "珊莎",
+  "plugins": [
+    {
+      "name": "feishu-kb-sync",
+      "source": "./",
+      "description": "同步飞书多维表格内容到画板，自动分类打标签，DSL精美图表"
+    }
+  ]
+}

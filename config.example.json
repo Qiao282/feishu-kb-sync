@@ -1,0 +1,11 @@
+{
+  "_说明": "复制为 ~/.lark-cli/sync/tag-boards.json 并填入你的实际值",
+  "base_token": "从多维表格URL中复制，如 Xsf9bjkZpaiPmXsQAHrcXqEhnFa",
+  "table_id": "从表格ID中复制，如 tblselB2TfrEDB0D",
+  "doc_url": "画板文档的飞书URL",
+  "doc_id": "画板文档的ID",
+  "boards": {
+    "概览": "替换为概览画板的block_token",
+    "示例标签": "替换为此标签画板的block_token"
+  }
+}
